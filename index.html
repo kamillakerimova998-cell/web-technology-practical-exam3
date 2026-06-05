@@ -1,0 +1,598 @@
+function reverseString(){
+  let str = document.getElementById("reverseInput").value;
+  document.getElementById("reverseResult").innerHTML =
+    str.split("").reverse().join("");
+}
+
+function extractChars(){
+  let str = document.getElementById("charInput").value;
+  document.getElementById("charResult").innerHTML =
+    str[2] + " " + str[3];
+}
+
+function toggleCase(){
+  let str = document.getElementById("toggleInput").value;
+  let result = "";
+
+  for(let char of str){
+    result += char === char.toUpperCase()
+      ? char.toLowerCase()
+      : char.toUpperCase();
+  }
+
+  document.getElementById("toggleResult").innerHTML = result;
+}
+
+function findSubstring(){
+  let main = document.getElementById("mainString").value;
+  let sub = document.getElementById("subString").value;
+
+  document.getElementById("substringResult").innerHTML =
+    main.indexOf(sub);
+}
+
+function countSpecial(){
+  let str = document.getElementById("specialInput").value;
+  let count = str.replace(/[a-zA-Z0-9]/g,"").length;
+
+  document.getElementById("specialResult").innerHTML = count;
+}
+
+function findRepeated(){
+  let str = document.getElementById("repeatInput").value;
+  let repeated = "";
+
+  for(let char of str){
+    if(str.indexOf(char) !== str.lastIndexOf(char)){
+      repeated += char + " ";
+    }
+  }
+
+  document.getElementById("repeatResult").innerHTML = repeated;
+}
+
+function createArray(){
+  let arr = [1,2,3,4,5];
+
+  document.getElementById("arrayResult").innerHTML = arr;
+}
+
+function lastElement(){
+  let arr = [10,20,30,40];
+
+  document.getElementById("lastResult").innerHTML =
+    arr[arr.length - 1];
+}
+
+function tenthCharacter(){
+  let str = document.getElementById("tenthInput").value;
+
+  document.getElementById("tenthResult").innerHTML =
+    str[9];
+}
+
+function mergeArrays(){
+  let a = [1,2];
+  let b = [3,4];
+
+  document.getElementById("mergeResult").innerHTML =
+    a.concat(b);
+}
+
+function doubleElements(){
+  let arr = [1,2,3];
+
+  let doubled = arr.map(x => x * 2);
+
+  document.getElementById("doubleResult").innerHTML =
+    doubled;
+}
+
+function findMaxMin(){
+  let arr = [3,9,1,5];
+
+  document.getElementById("maxminResult").innerHTML =
+    "Max: " + Math.max(...arr) +
+    " Min: " + Math.min(...arr);
+}
+
+function spliceInsert(){
+  let arr = [1,2,5];
+
+  arr.splice(2,0,3,4);
+
+  document.getElementById("spliceInsertResult").innerHTML =
+    arr;
+}
+
+function spliceDelete(){
+  let arr = [1,2,3,4,5];
+
+  arr.splice(1,2);
+
+  document.getElementById("spliceDeleteResult").innerHTML =
+    arr;
+}
+
+function calculate(op){
+  let n1 = Number(document.getElementById("num1").value);
+  let n2 = Number(document.getElementById("num2").value);
+
+  let result;
+
+  if(op === '+') result = n1 + n2;
+  if(op === '-') result = n1 - n2;
+  if(op === '*') result = n1 * n2;
+  if(op === '/') result = n1 / n2;
+
+  document.getElementById("calcResult").innerHTML =
+    result;
+}
+
+function checkPrime(){
+  let n = document.getElementById("primeInput").value;
+  let prime = true;
+
+  for(let i=2; i<n; i++){
+    if(n % i === 0){
+      prime = false;
+    }
+  }
+
+  document.getElementById("primeResult").innerHTML =
+    prime ? "Prime" : "Not Prime";
+}
+ase").value;
+  let power = document.getElementById("power").value;
+
+  document.getElementById("powerResult").innerHTML =
+    Math.pow(base,power);
+}
+
+function stringToArray(){
+  let str = document.getElementById("arrayString").value;
+
+  document.getElementById("arrayStringResult").innerHTML =
+    str.split(",");
+}
+
+function validateEmail(){
+  let email =
+    document.getElementById("emailInput").value;
+
+  let regex = /\S+@\S+\.\S+/;
+
+  document.getElementById("emailResult").innerHTML =
+    regex.test(email)
+    ? "Valid"
+    : "Invalid";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Technology Practical Exam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>WEB TECHNOLOGY PRACTICAL EXAM</h1>
+  <h2>Kamilla</h2>
+</header>
+
+<section class="profile-section">
+
+  <div class="profile-card">
+
+    <img
+      src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png"
+      alt="Profile"
+      class="profile-image"
+    >
+
+    <h2>Kamilla</h2>
+
+    <h3>Web Technology Student</h3>
+
+    <p>
+      Welcome to my Web Technology Practical Exam project.
+      This website contains 30 JavaScript tasks from SET C.
+    </p>
+
+    <div class="profile-info">
+      <p><strong>Subject:</strong> Web Technology</p>
+
+      <p><strong>Technologies:</strong>
+        HTML, CSS, JavaScript
+      </p>
+
+      <p><strong>Project:</strong>
+        Interactive JavaScript Website
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<div class="container">
+
+  <aside>
+
+    <h3>Tasks</h3>
+
+    <a href="#task1">Task 1</a>
+    <a href="#task2">Task 2</a>
+    <a href="#task3">Task 3</a>
+    <a href="#task4">Task 4</a>
+    <a href="#task5">Task 5</a>
+    <a href="#task6">Task 6</a>
+    <a href="#task7">Task 7</a>
+    <a href="#task8">Task 8</a>
+    <a href="#task9">Task 9</a>
+    <a href="#task10">Task 10</a>
+    <a href="#task11">Task 11</a>
+    <a href="#task12">Task 12</a>
+    <a href="#task13">Task 13</a>
+    <a href="#task14">Task 14</a>
+    <a href="#task15">Task 15</a>
+    <a href="#task16">Task 16</a>
+    <a href="#task17">Task 17</a>
+    <a href="#task18">Task 18</a>
+    <a href="#task19">Task 19</a>
+    <a href="#task20">Task 20</a>
+    <a href="#task21">Task 21</a>
+    <a href="#task22">Task 22</a>
+    <a href="#task23">Task 23</a>
+    <a href="#task24">Task 24</a>
+    <a href="#task25">Task 25</a>
+    <a href="#task26">Task 26</a>
+    <a href="#task27">Task 27</a>
+    <a href="#task28">Task 28</a>
+    <a href="#task29">Task 29</a>
+    <a href="#task30">Task 30</a>
+
+  </aside>
+
+  <main>
+
+    <section id="task1" class="task">
+      <h2>Task 1 - Reverse String</h2>
+
+      <input type="text" id="reverseInput">
+
+      <button onclick="reverseString()">
+        Reverse
+      </button>
+
+      <p id="reverseResult"></p>
+    </section>
+
+    <section id="task2" class="task">
+      <h2>Task 2 - Extract Characters</h2>
+
+      <input type="text" id="charInput">
+
+      <button onclick="extractChars()">
+        Extract
+      </button>
+
+      <p id="charResult"></p>
+    </section>
+
+    <section id="task3" class="task">
+      <h2>Task 3 - Toggle Case</h2>
+
+      <input type="text" id="toggleInput">
+
+      <button onclick="toggleCase()">
+        Toggle
+      </button>
+
+      <p id="toggleResult"></p>
+    </section>
+
+    <section id="task4" class="task">
+      <h2>Task 4 - Find Substring</h2>
+
+      <input type="text" id="mainString" placeholder="Main String">
+      <input type="text" id="subString" placeholder="Substring">
+
+      <button onclick="findSubstring()">
+        Find
+      </button>
+
+      <p id="substringResult"></p>
+    </section>
+
+    <section id="task5" class="task">
+      <h2>Task 5 - Count Special Characters</h2>
+
+      <input type="text" id="specialInput">
+
+      <button onclick="countSpecial()">
+        Count
+      </button>
+
+      <p id="specialResult"></p>
+    </section>
+
+    <section id="task6" class="task">
+      <h2>Task 6 - Find Repeated Characters</h2>
+
+      <input type="text" id="repeatInput">
+
+      <button onclick="findRepeated()">
+        Find
+      </button>
+
+      <p id="repeatResult"></p>
+    </section>
+
+    <section id="task7" class="task">
+      <h2>Task 7 - Create Array</h2>
+
+      <button onclick="createArray()">
+        Create
+      </button>
+
+      <p id="arrayResult"></p>
+    </section>
+
+    <section id="task8" class="task">
+      <h2>Task 8 - Last Array Element</h2>
+
+      <button onclick="lastElement()">
+        Show
+      </button>
+
+      <p id="lastResult"></p>
+    </section>
+
+    <section id="task9" class="task">
+      <h2>Task 9 - 10th Character</h2>
+
+      <input type="text" id="tenthInput">
+
+      <button onclick="tenthCharacter()">
+        Show
+      </button>
+
+      <p id="tenthResult"></p>
+    </section>
+
+    <section id="task10" class="task">
+      <h2>Task 10 - Merge Arrays</h2>
+
+      <button onclick="mergeArrays()">
+        Merge
+      </button>
+
+      <p id="mergeResult"></p>
+    </section>
+
+    <section id="task11" class="task">
+      <h2>Task 11 - Double Elements</h2>
+
+      <button onclick="doubleElements()">
+        Double
+      </button>
+
+      <p id="doubleResult"></p>
+    </section>
+
+    <section id="task12" class="task">
+      <h2>Task 12 - Max and Min</h2>
+
+      <button onclick="findMaxMin()">
+        Find
+      </button>
+
+      <p id="maxminResult"></p>
+    </section>
+
+    <section id="task13" class="task">
+      <h2>Task 13 - Splice Insert</h2>
+
+      <button onclick="spliceInsert()">
+        Insert
+      </button>
+
+      <p id="spliceInsertResult"></p>
+    </section>
+
+    <section id="task14" class="task">
+      <h2>Task 14 - Splice Delete</h2>
+
+      <button onclick="spliceDelete()">
+        Delete
+      </button>
+
+      <p id="spliceDeleteResult"></p>
+    </section>
+
+    <section id="task15" class="task">
+      <h2>Task 15 - Calculator</h2>
+
+      <input type="number" id="num1">
+      <input type="number" id="num2">
+
+      <button onclick="calculate('+')">+</button>
+      <button onclick="calculate('-')">-</button>
+      <button onclick="calculate('*')">*</button>
+      <button onclick="calculate('/')">/</button>
+
+      <p id="calcResult"></p>
+    </section>
+
+    <section id="task16" class="task">
+      <h2>Task 16 - Prime Number</h2>
+
+      <input type="number" id="primeInput">
+
+      <button onclick="checkPrime()">
+        Check
+      </button>
+
+      <p id="primeResult"></p>
+    </section>
+
+    <section id="task17" class="task">
+      <h2>Task 17 - Palindrome</h2>
+
+      <input type="text" id="palindromeInput">
+
+      <button onclick="checkPalindrome()">
+        Check
+      </button>
+
+      <p id="palindromeResult"></p>
+    </section>
+
+    <section id="task18" class="task">
+      <h2>Task 18 - Fibonacci Series</h2>
+
+      <button onclick="fibonacciSeries()">
+        Generate
+      </button>
+
+      <p id="fibonacciResult"></p>
+    </section>
+
+    <section id="task19" class="task">
+      <h2>Task 19 - Power Number</h2>
+
+      <input type="number" id="base">
+      <input type="number" id="power">
+
+      <button onclick="powerNumber()">
+        Calculate
+      </button>
+
+      <p id="powerResult"></p>
+    </section>
+
+    <section id="task20" class="task">
+      <h2>Task 20 - Only 10 Digits</h2>
+
+      <input type="text" maxlength="10">
+    </section>
+
+    <section id="task21" class="task">
+      <h2>Task 21 - String to Array</h2>
+
+      <input type="text" id="arrayString">
+
+      <button onclick="stringToArray()">
+        Convert
+      </button>
+
+      <p id="arrayStringResult"></p>
+    </section>
+
+    <section id="task22" class="task">
+      <h2>Task 22 - Validate Email</h2>
+
+      <input type="email" id="emailInput">
+
+      <button onclick="validateEmail()">
+        Validate
+      </button>
+
+      <p id="emailResult"></p>
+    </section>
+
+    <section id="task23" class="task">
+      <h2>Task 23 - Validate Mobile</h2>
+
+      <input type="text" id="mobileInput">
+
+      <button onclick="validateMobile()">
+        Validate
+      </button>
+
+      <p id="mobileResult"></p>
+    </section>
+
+    <section id="task24" class="task">
+      <h2>Task 24 - Signup Form</h2>
+
+      <form>
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section id="task25" class="task">
+      <h2>Task 25 - Display Data</h2>
+
+      <input type="text" id="displayInput">
+
+      <button onclick="displayData()">
+        Display
+      </button>
+
+      <p id="displayResult"></p>
+    </section>
+
+    <section id="task26" class="task">
+      <h2>Task 26 - Prevent Invalid Submit</h2>
+
+      <form onsubmit="return validateForm()">
+        <input type="text" id="requiredField">
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section id="task27" class="task">
+      <h2>Task 27 - Person Object</h2>
+
+      <button onclick="createPerson()">
+        Create
+      </button>
+
+      <p id="personResult"></p>
+    </section>
+
+    <section id="task28" class="task">
+      <h2>Task 28 - Loop Object</h2>
+
+      <button onclick="loopObject()">
+        Display
+      </button>
+
+      <p id="loopResult"></p>
+    </section>
+
+    <section id="task29" class="task">
+      <h2>Task 29 - Stopwatch</h2>
+
+      <h1 id="stopwatch">0</h1>
+
+      <button onclick="startWatch()">Start</button>
+      <button onclick="pauseWatch()">Pause</button>
+      <button onclick="resetWatch()">Reset</button>
+    </section>
+
+    <section id="task30" class="task">
+      <h2>Task 30 - Keypress Event</h2>
+
+      <input type="text" onkeyup="showTyped(this.value)">
+
+      <p id="typedResult"></p>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
